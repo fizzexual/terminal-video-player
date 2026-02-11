@@ -41,7 +41,7 @@
 
 ```bash
 # Clone the repository
-git clone https://github.com/yourusername/terminal-video-player.git
+git clone https://github.com/fizzexual/terminal-video-player.git
 cd terminal-video-player
 
 # Install dependencies
