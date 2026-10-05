@@ -1,12 +1,12 @@
 <div align="center">
 
-# 🎬 Terminal Video Player
+# 🎬 Terminal Video Player 🍂
 
 **Watch YouTube videos in your terminal with full RGB color at 60 FPS**
 
 [![Python](https://img.shields.io/badge/python-3.7+-blue.svg)](https://www.python.org/downloads/)
 [![License](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
-[![Platform](https://img.shields.io/badge/platform-Windows%20%7C%20macOS%20%7C%20Linux-lightgrey.svg)](https://github.com/yourusername/terminal-video-player)
+[![Platform](https://img.shields.io/badge/platform-Windows%20%7C%20macOS%20%7C%20Linux-lightgrey.svg)](https://github.com/fizzexual/terminal-video-player)
 
 [Features](#-features) • [Installation](#-installation) • [Usage](#-usage) • [Examples](#-examples)
 
@@ -15,6 +15,12 @@
 *Experience YouTube like never before - right in your terminal*
 
 </div>
+
+---
+
+## About
+
+A small Python script (about 250 lines) for terminal fans who want to play a YouTube video as colored half-block characters. It downloads the video with yt-dlp, resizes frames with OpenCV, prints them as 24-bit ANSI color and plays the audio through ffplay. It is a fun experiment rather than a maintained player. Note: the commands below call `ascii_youtube.py`, but the script in this repository is `main.py`.
 
 ---
 
@@ -204,10 +210,10 @@ MIT License - feel free to use this project however you'd like!
 
 ## 📊 Project Stats
 
-![GitHub stars](https://img.shields.io/github/stars/yourusername/terminal-video-player?style=social)
-![GitHub forks](https://img.shields.io/github/forks/yourusername/terminal-video-player?style=social)
-![GitHub issues](https://img.shields.io/github/issues/yourusername/terminal-video-player)
-![GitHub pull requests](https://img.shields.io/github/issues-pr/yourusername/terminal-video-player)
+![GitHub stars](https://img.shields.io/github/stars/fizzexual/terminal-video-player?style=social)
+![GitHub forks](https://img.shields.io/github/forks/fizzexual/terminal-video-player?style=social)
+![GitHub issues](https://img.shields.io/github/issues/fizzexual/terminal-video-player)
+![GitHub pull requests](https://img.shields.io/github/issues-pr/fizzexual/terminal-video-player)
 
 ---
 
